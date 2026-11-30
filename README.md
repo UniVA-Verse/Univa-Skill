@@ -5,7 +5,7 @@
 <!-- <p align="center">Media production for coding agents: from request and plan review to execution and delivery</p> -->
 
 <p align="center">
-  <a href="https://univa.online">Website</a> ·
+  <a href="https://univa-verse.github.io/Univa-Skill/showcase/">Website</a> ·
   <a href="https://arxiv.org/abs/2511.08521">Paper</a> ·
   <a href="README.zh-CN.md">简体中文</a>
 </p>

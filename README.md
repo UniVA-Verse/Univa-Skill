@@ -1,8 +1,14 @@
-# UniVA Skill
+<h1 align="center">
+  <img src="apps/web/public/favicon.png" alt="" height="36" align="middle" />&nbsp; UniVA Skill
+</h1>
 
-Create video, images, and audio, or analyze and edit existing footage with Codex, Claude Code, and other coding agents. UniVA also includes a local video editor that runs in your browser.
+<p align="center">Media tools for coding agents, plus a local video editor</p>
 
-[Website](https://univa.online) · [Paper](https://arxiv.org/abs/2511.08521) · [Benchmark](https://huggingface.co/datasets/UniVA-Agent/UniVA-Bench) · [Leaderboard](https://huggingface.co/spaces/UniVA-Agent/UniVA-Leaderboard) · [Discord](https://discord.gg/85GkGW897V) · [MIT License](LICENSE) · [简体中文](README.zh-CN.md)
+<p align="center">
+  <a href="https://univa.online">Website</a> ·
+  <a href="https://arxiv.org/abs/2511.08521">Paper</a> ·
+  <a href="README.zh-CN.md">简体中文</a>
+</p>
 
 ## Architecture
 

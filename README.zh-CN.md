@@ -1,8 +1,14 @@
-# UniVA Skill
+<h1 align="center">
+  <img src="apps/web/public/favicon.png" alt="" height="36" align="middle" />&nbsp; UniVA Skill
+</h1>
 
-用 Codex、Claude Code 等编程智能体生成视频、图片和音频，也可以分析或修改已有素材。项目还带了一个在浏览器里运行的本地视频剪辑台。
+<p align="center">面向编程智能体的媒体工具集，附带本地视频剪辑台</p>
 
-[官网](https://univa.online) · [论文](https://arxiv.org/abs/2511.08521) · [基准数据集](https://huggingface.co/datasets/UniVA-Agent/UniVA-Bench) · [排行榜](https://huggingface.co/spaces/UniVA-Agent/UniVA-Leaderboard) · [Discord](https://discord.gg/85GkGW897V) · [MIT 许可证](LICENSE) · [English](README.md)
+<p align="center">
+  <a href="https://univa.online">官网</a> ·
+  <a href="https://arxiv.org/abs/2511.08521">论文</a> ·
+  <a href="README.md">English</a>
+</p>
 
 ## 架构
 

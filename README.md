@@ -1,8 +1,8 @@
 <h1 align="center">
-  <img src="apps/web/public/favicon.png" alt="" height="36" align="middle" />&nbsp; UniVA Skill
+  <img src="docs/assets/readme/wordmark.svg" alt="UniVA Skill" width="560" />
 </h1>
 
-<p align="center">Media production for coding agents: from request and plan review to execution and delivery</p>
+<!-- <p align="center">Media production for coding agents: from request and plan review to execution and delivery</p> -->
 
 <p align="center">
   <a href="https://univa.online">Website</a> ·

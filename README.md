@@ -2,7 +2,7 @@
   <img src="docs/assets/readme/wordmark.svg" alt="UniVA Skill" width="560" />
 </h1>
 
-<!-- <p align="center">Media production for coding agents: from request and plan review to execution and delivery</p> -->
+<!-- <p align="center">Film production via coding agents: from request and plan review to execution and delivery</p> -->
 
 <p align="center">
   <a href="https://univa-verse.github.io/Univa-Skill/">Website</a> ·
@@ -337,7 +337,6 @@ The repository includes a Web editor based on OpenCut; frontend workspace packag
   howpublished = {GitHub repository},
   url          = {https://github.com/UniVA-Verse/univa-skill}
 }
-
 @misc{liang2025univauniversalvideoagent,
       title={UniVA: Universal Video Agent towards Open-Source Next-Generation Video Generalist}, 
       author={Zhengyang Liang and Daoan Zhang and Huichi Zhou and Rui Huang and Bobo Li and Yuechen Zhang and Shengqiong Wu and Xiaohan Wang and Jiebo Luo and Lizi Liao and Hao Fei},
@@ -347,5 +346,4 @@ The repository includes a Web editor based on OpenCut; frontend workspace packag
       primaryClass={cs.CV},
       url={https://arxiv.org/abs/2511.08521}, 
 }
-    
 ```

@@ -334,6 +334,15 @@ bun run check:repo
   author       = {Guo, Minghui and Liu, Linghao and Fei, Hao},
   year         = {2026},
   howpublished = {GitHub repository},
-  url          = {https://github.com/univa-agent/univa-skill}
+  url          = {https://github.com/UniVA-Verse/univa-skill}
+}
+@misc{liang2025univauniversalvideoagent,
+      title={UniVA: Universal Video Agent towards Open-Source Next-Generation Video Generalist}, 
+      author={Zhengyang Liang and Daoan Zhang and Huichi Zhou and Rui Huang and Bobo Li and Yuechen Zhang and Shengqiong Wu and Xiaohan Wang and Jiebo Luo and Lizi Liao and Hao Fei},
+      year={2025},
+      eprint={2511.08521},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2511.08521}, 
 }
 ```

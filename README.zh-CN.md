@@ -1,8 +1,8 @@
 <h1 align="center">
-  <img src="apps/web/public/favicon.png" alt="" height="36" align="middle" />&nbsp; UniVA Skill
+  <img src="docs/assets/readme/wordmark.svg" alt="UniVA Skill" width="560" />
 </h1>
 
-<p align="center">面向编程智能体的媒体制作框架：从需求、方案审阅到执行与交付</p>
+<!-- <p align="center">面向编程智能体的媒体制作框架：从需求、方案审阅到执行与交付</p> -->
 
 <p align="center">
   <a href="https://univa.online">官网</a> ·

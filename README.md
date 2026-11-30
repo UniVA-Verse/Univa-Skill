@@ -65,7 +65,7 @@ univa-skill/
 
 ## Examples
 
-Click a thumbnail to open the video. [Offline showcase](docs/showcase/index.html)
+Click a thumbnail to open the video. [Watch the showcase](https://univa-verse.github.io/Univa-Skill/showcase/)
 
 <table>
   <tr>

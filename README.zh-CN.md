@@ -65,7 +65,7 @@ univa-skill/
 
 ## 成片示例
 
-点击封面打开视频。[离线示例页](docs/showcase/index.html)
+点击封面打开视频。[在线观看示例](https://univa-verse.github.io/Univa-Skill/showcase/)
 
 <table>
   <tr>

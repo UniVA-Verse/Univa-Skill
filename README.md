@@ -5,7 +5,7 @@
 <!-- <p align="center">Media production for coding agents: from request and plan review to execution and delivery</p> -->
 
 <p align="center">
-  <a href="https://univa-verse.github.io/Univa-Skill/showcase/">Website</a> ·
+  <a href="https://univa-verse.github.io/Univa-Skill/">Website</a> ·
   <a href="https://arxiv.org/abs/2511.08521">Paper</a> ·
   <a href="README.zh-CN.md">简体中文</a>
 </p>
@@ -65,7 +65,7 @@ univa-skill/
 
 ## Examples
 
-Click a thumbnail to open the video. [Watch the showcase](https://univa-verse.github.io/Univa-Skill/showcase/)
+Click a thumbnail to open the video. [Watch the showcase](https://univa-verse.github.io/Univa-Skill/)
 
 <table>
   <tr>
@@ -335,6 +335,17 @@ The repository includes a Web editor based on OpenCut; frontend workspace packag
   author       = {Guo, Minghui and Liu, Linghao and Fei, Hao},
   year         = {2026},
   howpublished = {GitHub repository},
-  url          = {https://github.com/univa-agent/univa-skill}
+  url          = {https://github.com/UniVA-Verse/univa-skill}
 }
+
+@misc{liang2025univauniversalvideoagent,
+      title={UniVA: Universal Video Agent towards Open-Source Next-Generation Video Generalist}, 
+      author={Zhengyang Liang and Daoan Zhang and Huichi Zhou and Rui Huang and Bobo Li and Yuechen Zhang and Shengqiong Wu and Xiaohan Wang and Jiebo Luo and Lizi Liao and Hao Fei},
+      year={2025},
+      eprint={2511.08521},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2511.08521}, 
+}
+    
 ```

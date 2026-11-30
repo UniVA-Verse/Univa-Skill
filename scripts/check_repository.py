@@ -36,7 +36,7 @@ MACHINE_PATH = re.compile(r"/(?:Users/[^/\s]+|home/u\d+[^/\s]*)/")
 LINK = re.compile(r"\]\(([^)\s]+)\)|(?:src|href)=[\"']([^\"']+)[\"']")
 DOCUMENTS = {
     "README.md", "README.zh-CN.md", "docs/local-setup-reference.md",
-    "docs/local-setup-reference.zh-CN.md", "docs/showcase/index.html",
+    "docs/local-setup-reference.zh-CN.md", "docs/index.html",
 }
 
 

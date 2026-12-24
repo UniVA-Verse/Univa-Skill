@@ -1,3 +1,11 @@
+<p align="center">
+  <a href="docs/assets/readme/univa-skill-trailer.mp4">
+    <img src="docs/assets/readme/univa-skill-trailer.jpg" alt="UniVA-Skill trailer" width="800" />
+    <br />
+    <strong>▶ Watch the UniVA-Skill trailer</strong>
+  </a> · 2:12
+</p>
+
 <h1 align="center">
   <img src="docs/assets/readme/wordmark.svg" alt="UniVA Skill" width="560" />
 </h1>
